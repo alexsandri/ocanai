@@ -1,0 +1,7 @@
+.buorg{ display:block; position:fixed}
+.view-first:hover .mask{  background:#67b2f0;   filter: alpha(opacity=60);}
+.view-first:hover p, .view-first:hover h4{ background:#000;  filter: alpha(opacity=80);}
+.Press .rsSlide, .Press .rsSlide .P-Left .PressImg img{filter: alpha(opacity=20);}
+.Press .rsActiveSlide ,.Press .rsActiveSlide .P-Left .PressImg img{ filter: alpha(opacity=100);}
+#top{ top:33px}
+.InnerContainer{ padding-top:133px}

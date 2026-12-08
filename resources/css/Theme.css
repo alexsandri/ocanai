@@ -1,0 +1,312 @@
+.MessageIcon, .Established,  .location, .WebLaunched, .Employeed, .Clients, .WebDIcon,.DomainIcon,.InternetIcon,.PowerPanelIcon,.GrpahicsIcon,.SoftIcon,.MobIcon,.PrintIcon,.SignIcon,.ReachUs a span,
+.ls-v5 .ls-bottom-slidebuttons a,.Proposal span, .DocIcon, .CountryIcon,.SEOIcon,.OCMSIcon,.PDFIcon,.LinkIcon, .FormIcon, .FacebookShare, .Tweeter, .GooglePlus, .Printerest, .Linkedin, .zipicon, .excelicon, .wordicon,.Retention, .WHostIcon,.WMaintenanceIcon,.crmIcon{background-image:url(../images/sprite.png); background-repeat:no-repeat; display:inline-block }
+.WHostIcon{ background-position:-222px -22px}
+.WMaintenanceIcon{ background-position:-219px 2px;}
+.OCMSIcon{background-position:-212px -87px}
+.SEOIcon{ background-position:-192px -87px}
+.DocIcon{ background-position:0 -15px}
+.content {background: #fff}
+.section h2, .CoreValues .WeDo h2,.F-Title{ color:#5d5d5d;}
+.BlueBg{ background:#87C9EB}
+.TakeLook h2, .TakeLook li span b,.WeDo h2,.WeDo li h3, .WeDo li h3 a, ul.services_nav li a:hover,a span.ph_footer,.copy_part a,.region a,.ddsmoothmenu ul li a{ color:#fff;}
+.crmIcon{background-position:-438px -94px}
+.TakeLook p,.TakeLook li h3{ color:#000;}
+.TakeLook li span {border: 7px solid #C3E4F5;}
+.rsArrow {background:#e8477f; }
+.ls-nav-prev,.ls-nav-next{color:#fff; background:#E8477F}
+a.ls-nav-prev,a.ls-nav-next{ color:#fff}
+.WhitePatternBg {background:url(../images/white-pattern-bg.jpg) repeat-x center top #fff; color:#7f7f7f; }
+.WeAre li img + a {box-shadow: 0 0 55px #a6a6a6 inset;-moz-box-shadow: 0 0 55px #a6a6a6 inset;-webkit-box-shadow: 0 0 55px #a6a6a6 inset;}
+.WeAre li h3, .WeAre li h3 a{ color:#108cf4}
+.WeAre li:hover a{ color:#0d2d5c}
+.BlackPatternBg{background:url(../images/black-pattern-bg.jpg) repeat left top; color:#919191;}
+.WeDo li.web span { background:#7bb3d9;}
+.WeDo li.webHost span{ background:#E89494}
+.WeDo li.webMaintenance span{ background:#7983B7}
+.WeDo li.PowerPanel span{background:#42B9C4}
+.WeDo li.mobile span { background:#b99ac6;}
+.WeDo li.IM span { background:#e87992;}
+.WeDo li.eCom span { background:#f6c542;}
+.WeDo li.software span { background:#01c49a;}
+.WeDo li.openCMS span { background:#f17a40;}
+.WeDo li.threedgraphic span { background:#ea94c7;}
+.WeDo li.Printing span { background:#94dc8b;}
+.WeDo li.crm span { background:#FCD392;}
+.WeDo li.Graphic span { background:#eacb94;}
+.WebDIcon{ background-position:-72px -87px}
+.DomainIcon{background-position:-112px -87px;}
+.InternetIcon{background-position:-92px -87px ;}
+.PowerPanelIcon{background-position:-252px -87px ;}
+.GrpahicsIcon{background-position:-52px -87px ;}
+.SoftIcon{background-position:-172px -87px ;}
+.MobIcon{background-position:-232px -87px ;}
+.PrintIcon{background-position:-132px -87px ;}
+.SignIcon{background-position:-199px -21px;}
+ul.services_nav li a,a.sale_emil,.copy_part a:hover{color: #37A5DD;}
+.search_bg,.ReachUs a {background-color: #000000;}
+.footer_mail_icn i {border: 3px solid #424242;color: #424242;}
+input.inp_serch {background-color: #000000;}
+.inp_go {background-color: #37A5DD; color: #000000;}
+a.ph_icn i {border: 3px solid #37A5DD; color: #37A5DD;}
+.GetTouch a i {border: 3px solid #5A5A5A; color: #5A5A5A;}
+.GetTouch a:hover i { background-color:#37A5DD !important; border: 3px solid #37A5DD;  color: #181818;}
+.ReachUs a:hover{ background:#fff}
+.fotter_brd {border-bottom: 1px solid #3B3B3B;}
+footer{ border-top:solid 1px #000}
+.footer_bg{	background:url(../images/black-pattern-bg.jpg) repeat scroll left top ;	 color: #5d5d5d; border-top:1px solid #3397CA}
+.ClientSection{ background:url(../images/clients_bg.jpg) repeat-x left top #ececec;}
+.ClientLogoDiv .circuldiv {border: 12px solid #fff; background:#dedede;}
+.ClientLogoDiv circuldiv:hover{background-color:#58b0dd; }
+.ClientLogoDiv .circuldiv:hover .CLogoHover {background-color: #37a5dd; filter: alpha(opacity=80);}
+.ClientLogoDiv .CLogoHover i { background:#000; color:#fff;}
+.ClientLogoDiv .bx-wrapper .bx-controls-direction a{ color:#ccc}
+/*header css*/
+.TopBlackBox{background:#393939; background:-moz-linear-gradient(top,#393939 1%,#161616 100%);  border-bottom:1px solid #000; color:#fff; background:-webkit-gradient(linear,left top,left bottom,from(#393939),to(#161616));  background:linear-gradient(to bottom,#393939 1%,#161616 100%)}
+.TopBlackBox li { border-right:1px solid #2d2d2d; border-left:1px solid #131313;}
+.TopBlackBox li{color:#a9a9a9}
+.TopBlackBox li a{color:#a9a9a9}
+/*.TopBlackBox li a:hover{color:#fff}*/
+.TopBlackBox li i { border:1px solid #37a5dd; color:#37a5dd; }
+/*.TopBlackBox li a:hover i { color:#fff ; border:1px solid #fff;}*/
+.TopBlackBox li { border-right:1px solid #2d2d2d; border-left:1px solid #131313;}
+.TopGlowBg{background:#0544d9; border-top:1px solid #1f344f}
+.TopGlowBg .container{ background:url(../images/logobg.png) no-repeat left top}
+.ddsmoothmenu ul li a span{ border-bottom:solid 3px transparent;}
+
+.ddsmoothmenu ul li a.Blue span{ border-color:#7BB3D9}
+.ddsmoothmenu ul li:hover a.Blue, .ddsmoothmenu ul li.selected a.Blue{ background:#7BB3D9}
+.ddsmoothmenu ul li .Blue .MegaMenuLeft li a:hover{/* background:none; color:#0D2D5C*/}
+.ddsmoothmenu ul li ul.Blue .MegaMenuLeft li a, .Blue .MegaMenuRight h3,.ddsmoothmenu ul li .Blue .MegaMenuRight h5 a:hover, .Blue .MegaMenuRight .B-Sub-Title{/*color:#7BB3D9*/}
+.Blue .MenuImg img{	border: 10px solid #7BB3D9;}
+
+.ddsmoothmenu ul li a.LightGreen span{border-color:#94DC8B}
+.ddsmoothmenu ul li:hover a.LightGreen, .ddsmoothmenu ul li.selected a.LightGreen {background:#94DC8B}
+.ddsmoothmenu ul li .LightGreen .MegaMenuRight h5 a:hover{/* background:none; color:#94DC8B*/}
+/*.ddsmoothmenu ul li .LightGreen .MegaMenuLeft li a:hover{color:#0D2D5C}*/
+.ddsmoothmenu ul li ul.LightGreen .MegaMenuLeft li a, .LightGreen .MegaMenuRight h3, .LightGreen .MegaMenuRight .B-Sub-Title{ /*color:#94DC8B*/}
+.LightGreen .MenuImg img{border: 10px solid #94dd8b;}
+
+
+.ddsmoothmenu ul li a.Pink span{border-color:#E87992}
+.ddsmoothmenu ul li:hover a.Pink, .ddsmoothmenu ul li.selected a.Pink{background:#E87992}
+.ddsmoothmenu ul li .Pink .MegaMenuRight h5 a:hover{ /*background:none; color:#E87992*/}
+/*.ddsmoothmenu ul li .Pink .MegaMenuLeft li a:hover{color:#0D2D5C}*/
+.ddsmoothmenu ul li ul.Pink .MegaMenuLeft li a, .Pink .MegaMenuRight h3, .Pink .MegaMenuRight .B-Sub-Title{ /*color:#E87992*/}
+.Pink .MenuImg img{border: 10px solid #E87992;}
+
+
+.ddsmoothmenu ul li a.Green span{border-color:#01C49A}
+/*24-12-14*/
+.ddsmoothmenu ul li a.lightorange span{border-color:#f17a40;}
+.ddsmoothmenu ul li:hover a.lightorange, .ddsmoothmenu ul li.selected a.lightorange{background:#f17a40;}
+
+.ddsmoothmenu ul li:hover a.Green, .ddsmoothmenu ul li.selected a.Green{background:#01C49A}
+.ddsmoothmenu ul li .Green .MegaMenuRight h5 a:hover{/* background:none; color:#01C49A*/}
+/*.ddsmoothmenu ul li .Green .MegaMenuLeft li a:hover{color:#0D2D5C}*/
+.ddsmoothmenu ul li ul.Green .MegaMenuLeft li a, .Green .MegaMenuRight h3, .Green .MegaMenuRight .B-Sub-Title{/* color:#01C49A*/}
+.Green .MenuImg img{border: 10px solid #01C49A;}
+
+
+.ddsmoothmenu ul li a.Yellow span{border-color:#F6C542}
+.ddsmoothmenu ul li:hover a.Yellow, .ddsmoothmenu ul li.selected a.Yellow{background:#F6C542}
+.ddsmoothmenu ul li .Yellow .MegaMenuLeft li a:hover{ /*background:none; color:#0D2D5C*/}
+.ddsmoothmenu ul li ul.Yellow .MegaMenuLeft li a, .Yellow .MegaMenuRight h3,.ddsmoothmenu ul li .Yellow .MegaMenuRight h5 a:hover, .Yellow .MegaMenuRight .B-Sub-Title{/*color:#F6C542*/}
+.Yellow .MenuImg img{	border: 10px solid #F6C542;}
+
+
+.mega-menu h3.latest_blog{color: #0B8EFF;}
+.date_part{	border: 3px solid #87c9eb; color:#0f2d5a;}
+.ddsmoothmenu ul li .MegaMenuRight h5,.ddsmoothmenu ul li .MegaMenuRight h5 a{color:#9F9F9F;}
+.MegaMenuRight h3{color:#108cf4}
+.MegaMenuRight .B-Sub-Title{ color:#5d5d5d;}
+.ddsmoothmenu ul li li a{ background:url(../images/circul-bullet.png) no-repeat left 10px}
+.ddsmoothmenu ul li li a:hover, .ddsmoothmenu ul li li a.selected{ color:#108CF4}
+/*header css end*/
+
+/*intro*/
+section#netcluesIntro .introText {background: url(../images/introtxt.png) no-repeat fixed 50% 50%;background-size:50% auto;}
+
+
+section#netcluesIntro_b {	background: #feca22 url(../images/intro-bg.jpg) center center  no-repeat fixed;	border-top: 1px solid #359dd2; background-size:cover}
+section#netcluesIntro_b .introText {background: url(../images/introtxt.png) no-repeat fixed 50% 50%;background-size:50% auto;}
+section#netcluesIntro_c.story {	height: 100px; background:#fff bottom fixed;}
+
+
+#top.omnipresent.filled-in {background: url(../images/top-bg.jpg) repeat-x left top;}
+nav.withbg {	color: #fff}
+nav #logobox a #logo {background: transparent url(../images/logo.png) 0 top no-repeat;	}
+section#netcluesIntro {	background: #37a6de;}
+
+.Proposal{ background:#080a16; border:solid 6px #fff;}
+a.Proposal{color:#37a5dd}
+a.Proposal:hover{color:#fff}
+
+/* Flags */
+#ky {background-image: url(../images/flags/cayman.png);}
+#us {background-image: url(../images/flags/us.png);}
+#ca {background-image: url(../images/flags/ca.png);}
+#in {background-image: url(../images/flags/india.png);}
+#ma {background-image: url(../images/flags/malasia.png);}
+#my {background-image: url(../images/flags/malasia.png);}
+#bhs {background-image: url(../images/flags/bahamas.png);}
+#wl{background-image: url(../images/flags/global.png);}
+#ww{background-image: url(../images/flags/global.png);}
+#polyglotLanguageSwitcher a#wl{ background-position:10px 1px}
+#polyglotLanguageSwitcher a#ww{ background-position:10px 1px}
+
+
+#toTop {background:#37A5DD; color:#fff;}
+.TooltipBg{ background:url(../images/client_tooltipbg.jpg) repeat}
+.TooltipLeft p{ color:#fff;}
+.TooltipLeft span{ color:#37a5dd}
+.ClientName{ color:#757575}
+.CloseBtn a{ color:#fff; background:#37a5dd}
+.CloseBtn a:hover{ background:#046CC4}
+.TooltipArrow{ color:#141414}
+#jPanelMenu-menu li a{ background:url("../images/menu-arrow.png") no-repeat scroll 8px 17px}
+#jPanelMenu-menu li a:hover{ background:url("../images/menu-arrow-hover.png") no-repeat scroll 8px 17px}
+#jPanelMenu-menu li li li a:hover{ background-position:32px 17px}
+
+
+.WeAreBg, .TeamBg{ background: url(../images/cmny-bg.jpg) top center repeat-x;}
+.InnerContainer .section h1{ color:#0f2d5a}
+.B-Sub-Title{ color:#7BB3D9;}
+.WeAreBg .web h3, .WeAreBg .web h3 a{color:#3f81bb}
+.WeAreBg .mobile h3, .WeAreBg .mobile h3 a{color:#8a619d}
+.WeAreBg .IM h3, .WeAreBg .IM h3 a{color:#d53d57}
+.WeAreBg .eCom h3, .WeAreBg .eCom h3 a{color:#ee9b13}
+.WeAreBg .software h3, .WeAreBg .software h3 a{color:#009a61}
+.WeAreBg .openCMS h3, .WeAreBg .openCMS h3 a{color:#e53e12}
+.WeAreBg .WeDo li p,.CoreValues li h3, .CoreValues li h3 a,.Press h3, .Press h3 a,.CallToday{ color:#000;}
+.CoreValues li.Satisfaction span{ border:solid 7px #d7e8f4}
+.CoreValues li.Approach span{ border:solid 7px #eae1ee}
+.CoreValues li.Efficiency span{ border:solid 7px #f8d7de}
+.CoreValues li.Quality span{ border:solid 7px #fcedc6}
+.CoreValues li.PlaceWork span{ border:solid 7px #b2ede1}
+.Team{ background:#f2f2f2}
+.Team .WeAre li h3, .Team .WeAre li h3 a{ color:#5d5d5d}
+.MoreTeamBtn{ background:#000; border:solid 6px #fff;}
+a.MoreTeamBtn, .TimeLine a{ color:#108cf4}
+a.MoreTeamBtn:hover{ color:#fff;}
+#newspaper{ background:#f2f2f2; border-top:solid #e5e5e5 1px; border-bottom:solid #e5e5e5 1px; color:#7f7f7f}
+.AuthorImg img{ border:solid 6px #fff;}
+.Press p, .Date{color:#7f7f7f}
+.CallToday span{ color:#5d5d5d}
+#progress-nav li i.active{ color:#37A5DD}
+#progress-nav li i{ color:#bbb}
+.Gray{ background:#bbb}
+.Gray:hover, .WorkSubCat li a.selected .Gray{ background:#5d5d5d}
+.PressBtn li a{ color:#c8c8c8}
+.PressBtn li a.active{ color:#108cf4}
+.PressBtn li a span{ background:#dfdfdf}
+.PressBtn li a.active span{ background:#108cf4}
+.PressBtn li a.active span b{ border:solid 3px #108cf4; background:#fff}
+
+.Services{background: url(../images/services-bg.jpg) top center repeat-x;}
+.ServicesMobile{background: url(../images/services-mobile-bg.jpg) top center repeat-x;}
+.ServicesList li h2, .ServicesList li h2 a{ color:#5d5d5d;}
+.ServicesList li h2 a:hover{ color:#7BB3D9;}
+
+/*24-12-14*/
+.client-services{background: url(../images/client-services-bg.jpg) top center repeat-x;}
+
+
+/*popup start*/
+.popup-containner{background:#FFF}
+.Refresh,.icon-help-circled{color:#118CF4}
+.submit-btn a:hover, .popup-btn a:hover{background:#046CC4}
+.refresh-icn:hover .icon-arrows-cw, .btm-link:hover .icon-right-open{color:#046CC4}
+.close{background:#108CF4;}
+.close .icon-cancel{color:#FFF;}
+.close:hover{background:#046CC4}
+/*close popup*/
+
+.InnerContainer .ClientLogoDiv .circuldiv{ background:#fff; border-color:#dedede}
+.Client{background: url(../images/client-bg.jpg) top center repeat-x;}
+.Client .B-Sub-Title{ color:#EE9B13}
+.TeamBg .B-Sub-Title{ color:#7ED573}
+.TeamPage{ background:#fff;}
+
+.WorkBg{background: url(../images/work-bg.jpg) top center repeat-x;}
+
+.ContactPage{ background:#e5f9f5}
+.ContactPage h3{ color:#01C49A}
+
+.top-brd-bg{ background:url(../images/top-brd-bg.png) repeat-x left bottom}
+.RequireField{ color:#ff0000}
+.SiteMap li{ background:url(../images/circul-bullet.png) left 5px no-repeat}
+.SiteMap li li{ background:url(../images/circul-bullet2.png) left 5px no-repeat}
+.Popular li{ background:url(../images/circul-bullet.png) no-repeat left 5px}
+.error, .FormBlock label.error{ color:#ff0000;}
+.T-Row{ background:url(../images/grayLine.jpg) repeat-y center top}
+
+/*404 page*/
+.error-bg{background:url(../images/404-wrapper.jpg) repeat}
+.main-error-bg{background:url(../images/404-bg.png) repeat;box-shadow:0 0 10px 0 rgba(0, 0, 0, 0.2);border-radius:10px;border:solid 1px #3ca8df}
+.big-font{color:#091B46}
+.all-txt, .error-containner .GetTouch, .small-font{color:#FFF }
+.error-containner .GetTouch a i{border: 3px solid #091B46;color: #091B46;}
+.error-containner .GetTouch a:hover i{background:#FFF !important}
+.error-containner{color:#000}
+
+
+/*sitemap*/
+.main-title, .sitemap-new .main-title a, .sitemap-new ul.site-menu li a:hover i, .sitemap-new ul.site-menu li a:hover,.sitemap-new .main-title{color:#37A5DD}
+.sitemap-new .main-title a:hover, .sitemap-new ul.site-menu li a i{color:#091B46}
+.sitemap-new ul.site-menu li a{color: #5D5D5D}
+.SubLinkTxt li{ background: url(../images/circul-bullet2.png) no-repeat left 5px }
+
+
+/*update brpwser*/
+.ie{background-image:url(../images/ie.png)}
+.chrome{background-image:url(../images/chrome.png)}
+.firefox{background-image:url(../images/firefox.png)}
+.safari{background-image:url(../images/safari.png)}
+.opera{background-image:url(../images/opera.png)}
+.browser-wrap:hover{color:#091B46;background-color:#f0efef;}
+
+/* story*/
+.StoryRight li { background:url(../images/circul-bullet.png) no-repeat left 5px}
+
+
+.ls-loading-indicator{background-image: url(../images/loader-new.GIF)}
+
+.Banner{ background:url(../images/iconbg.jpg) left top repeat #37A6DE}
+
+/* advertise  with us page start*/
+.AddBox .step-arrow{ background:url(../images/step-arrow.png) no-repeat;}
+.mask i.info{background:url(../images/upload.png) no-repeat center center;}
+.AddBox section.Second .mask i.info{background:url(../images/target.png) no-repeat center center;}
+.AddBox section.Third .mask i.info{background:url(../images/report.png) no-repeat center center;}
+/* advertise  with us page end*/
+
+/* before after new design css start*/
+.R-GrayBg{ background:url(../images/R-GrayBg.png) no-repeat}
+.BlueStripe{ background:url("../images/StripeWay.jpg") no-repeat scroll right top rgba(0, 0, 0, 0); margin-top:-20px}
+.BlueStripeRepeat{ background:url("../images/StripeBg.jpg") repeat-y scroll right top rgba(0, 0, 0, 0)}
+.BlueTriangle{ background:url(../images/BlueTriangle.png) no-repeat right bottom}
+.HideContent{ background:url(../images/GrayBg2.png) no-repeat}
+.HelpBtn{ background:url(../images/Help_Btn.png) no-repeat}
+.RightFixBanner.open .HelpBtn{ background:url(../images/Help_Btn_hover.png) no-repeat}
+/* before after new design css end*/
+
+
+@media (max-width:480px) {
+#us {background-image: url(../images/flags/us-iphone.png);}
+#ca {background-image: url(../images/flags/ca-iphone.png);}
+#in {background-image: url(../images/flags/india-iphone.png);}
+#ky{background-image: url(../images/flags/cayman-iphone.png);}
+#ma {background-image: url(../images/flags/malasia-iphone.png);}
+#my {background-image: url(../images/flags/malasia-iphone.png);}
+#bhs {background-image: url(../images/flags/bahamas-iphone.png);}
+#wl{background-image: url(../images/flags/global-iPhone.png);}
+#ww{background-image: url(../images/flags/global-iPhone.png);}
+#polyglotLanguageSwitcher a#wl{ background-position:7px 1px}
+#polyglotLanguageSwitcher a#ww{ background-position:7px 1px}
+}
+
+.FormNote
+{
+    float:left;
+    padding-bottom: 5px;
+}

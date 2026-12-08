@@ -1,0 +1,10 @@
+
+RewriteEngine On
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^index.html$ ?
+RewriteRule ^([^/\.]+)/?$ ?page=$1
+RewriteRule ^([^/\.]+)/([^/\.]+)/?$ ?page=$1&action=$2
+RewriteRule ^([^/\.]+)/([^/\.]+)/([^/\.]+)/?$ ?page=$1&action=$2&id=$3
+RewriteRule ^([^/\.]+)/([^/\.]+)/([^/\.]+)/([^/\.]+)/?$ ?page=$1&action=$2&id=$3&id2=$4
+RewriteRule ^([^/\.]+)/([^/\.]+)/([^/\.]+)/([^/\.]+)/([^/\.]+)/?$ ?page=$1&action=$2&id=$3&id2=$4&id3=$5

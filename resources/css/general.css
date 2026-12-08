@@ -1,0 +1,85 @@
+blockquote:before, blockquote:after, q:before, q:after {
+content:"";
+}
+blockquote, q {
+quotes:"" "";
+}
+a{
+cursor: pointer;
+text-decoration:none;
+}
+br.both{
+clear:both;
+}
+#backgroundPopup{
+display:none;
+position:fixed;
+_position:absolute; /* hack for internet explorer 6*/
+height:100%;
+width:100%;
+top:0;
+left:0;
+background:#000000;
+border:1px solid #cecece;
+z-index:99999999;
+}
+#popupContact{
+display:none;
+position:fixed;
+_position:absolute; /* hack for internet explorer 6*/
+z-index:2;
+padding:12px;
+font-size:13px;
+}
+#popupContact h1{
+text-align:left;
+color:#000 !important;
+font-size:22px;
+font-weight:700;
+
+}
+#popupContact h1 span{
+text-align:left;
+color:#2E5B13 !important; margin:0 !important;
+
+}
+#popupContactClose{
+font-size:14px;
+line-height:14px;
+right:6px;
+top:4px;
+position:absolute;
+color:#6fa5fd;
+font-weight:700;
+display:block;
+}
+h2.popop_title{font-family: "Myriad Pro",serif;font-size:30px;font-weight: bold;text-transform:uppercase;color:#fff;letter-spacing:0px;background:#fe5252;display:block;text-align:left}
+
+
+@media (max-width:768px)
+{
+       #popupContact{left:45px !important}
+}
+
+/*@media (max-width:800px)
+{
+      #popupContact{top:45px !important}
+} */
+/*@media (max-width:640px)
+{
+    .popup-containner{width:70%;}
+     #popupContact{left:-4px !important}	
+}
+
+@media (max-width:480px)
+{
+   .popup-containner{width:70%;}
+   #popupContact{left:0px !important}
+}*/
+
+
+
+/*@media  (max-width:320px) {
+  .popup-containner{width:70%;}
+  #popupContact{left:-8px !important}
+}*/

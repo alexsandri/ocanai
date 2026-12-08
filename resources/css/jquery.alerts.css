@@ -1,0 +1,56 @@
+#popup_container {
+	font-family: Arial, sans-serif;
+	font-size: 12px;
+	min-width: 200px !important; /* Dialog will be no smaller than this */
+	max-width: 357px !important; /* Dialog will wrap after this width */
+/*        top:40% !important; 
+        left:44% !important;*/
+	color: #2e5b13; 
+        z-index: 99999999;
+}
+
+#popup_title {
+
+	margin:0 0 0 0; padding:0; color:#003f8f; font-size:25px; font-family:'Ameretto Wide';
+}
+
+#popup_content {
+	padding: 1em 1.75em;
+	margin: 0em;
+}
+
+#popup_content.alert {
+        border:5px solid #37A5DD;
+        background: none repeat scroll 0 0 #FFFFFF;
+        border: 5px solid #37A5DD;
+        color: #5D5D5D;
+}
+
+#popup_content.confirm {
+	border:5px solid #204396;
+	
+}
+
+#popup_content.prompt {
+
+}
+
+#popup_message { text-align:center; line-height:23px; font-size:14px;color:#5D5D5D;
+	
+}
+.alert input[type=button]{ border:none; font-size:18px; padding:5px 10px}
+
+#popup_panel {
+	margin: auto;
+    padding-top: 10px;
+    text-align: center;
+    width: 220px;
+}
+
+#popup_prompt {
+	margin: .5em 0em;
+}
+
+.pop-top-bg {width:544px; height:27px;}
+.pop-btm-bg { width:544px; height:27px;}
+.alert-popup-bg {width:521px; background:#fff;  border-top:none; border-bottom:none;}
